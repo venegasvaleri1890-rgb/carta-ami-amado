@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta para Rony ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffb6c1, #ff69b4, #ffc0cb);
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .carta {
+            width: 80%;
+            max-width: 700px;
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            animation: aparecer 2s ease;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ff1493;
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 20px;
+            color: #444;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        .firma {
+            text-align: right;
+            margin-top: 30px;
+            font-size: 25px;
+            color: #ff1493;
+            font-weight: bold;
+        }
+
+        .corazon {
+            position: absolute;
+            color: white;
+            font-size: 25px;
+            animation: flotar 6s linear infinite;
+        }
+
+        @keyframes flotar {
+            0% {
+                transform: translateY(100vh);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateY(-10vh);
+                opacity: 1;
+            }
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="carta">
+        <h1>💖 Para Mi Chocolate 💖</h1>
+
+        <p>
+            Querido Rony:
+        </p>
+
+        <p>
+            Me dijiste que escribiera algo memorable, así que aquí va...
+        </p>
+
+        <p>
+            Aún recuerdo aquel 13 de septiembre, cuando te vi jugando en la iglesia
+            con una alegría tan pura, como la de un niño pequeño. Desde ese momento
+            sentí algo raro, algo que no sabía cómo llamar… tal vez ahí comenzó
+            nuestro clip de amor. ✨
+        </p>
+
+        <p>
+            También recuerdo la primera vez que nos vimos. Yo estaba toda nerviosa,
+            parecía loquita, y Michell y Pistola intentando calmarme. Pero para mí
+            todo fue mágico. Desde ese día algo en mi corazón cambió.
+        </p>
+
+        <p>
+            Amo ser tu novia. Amo cada momento contigo, incluso cuando a veces sos
+            un gran pleitista jaja, porque aun así te amo con todo mi corazón. ❤️
+        </p>
+
+        <p>
+            Quiero que siempre recuerdes lo mucho que podés lograr. Tenés un gran
+            futuro y aquí voy a estar siempre para apoyarte, para aplaudir cada uno
+            de tus logros y recordarte lo valioso que sos.
+        </p>
+
+        <p>
+            Gracias por llegar a mi vida y hacerla más bonita.
+        </p>
+
+        <div class="firma">
+            Te amo muchísimo, mi chocolate 🤎
+        </div>
+    </div>
+
+    <!-- Corazones -->
+    <div class="corazon" style="left:10%;">❤️</div>
+    <div class="corazon" style="left:25%; animation-delay:2s;">💖</div>
+    <div class="corazon" style="left:50%; animation-delay:4s;">💕</div>
+    <div class="corazon" style="left:75%; animation-delay:1s;">💘</div>
+    <div class="corazon" style="left:90%; animation-delay:3s;">❤️</div>
+
+</body>
+
+</html>
